@@ -1,0 +1,42 @@
+.about {
+  padding: 8rem 6rem;
+}
+.top {
+  max-width: 990px;
+}
+
+.label {
+  color: #4d7dff;
+  font-size: 1.2rem;
+  letter-spacing: 4px;
+}
+
+.top h2 {
+  margin-top: 1.5rem;
+
+  font-size: clamp(3rem, 6vw, 6rem);
+
+  line-height: 1.05;
+
+  color: white;
+
+  max-width: 900px;
+}
+
+.top p {
+  margin-top: 2rem;
+
+  max-width: 700px;
+
+  color: #8b92a5;
+
+  font-size: 1.4rem;
+
+  line-height: 1.9;
+}
+
+@media (max-width: 990px) {
+  .about {
+    padding: 8rem 1rem;
+  }
+}

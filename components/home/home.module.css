@@ -1,0 +1,131 @@
+.hero {
+  padding: 2rem 5rem;
+}
+.tagline {
+  color: #4d7dff;
+  letter-spacing: 1.5px;
+  font-size: 1.2rem;
+  margin-bottom: 5rem;
+}
+
+.heroTitle {
+  font-family: Georgia, serif;
+  font-size: 10rem;
+  line-height: 0.9;
+  font-weight: 400;
+  /* max-width: 900px; */
+}
+
+.heroTitle span {
+  color: #4d7dff;
+}
+
+.heroDesc {
+  margin-top: 4rem;
+
+  max-width: 650px;
+
+  color: #8d93a6;
+
+  font-size: 1.8rem;
+  line-height: 1.8;
+}
+
+.buttons {
+  display: flex;
+  gap: 2rem;
+  margin-top: 2rem;
+}
+.primaryBtn {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  background: #315fff;
+  border: 1px solid #315fff;
+  color: var(--foreground);
+  padding: 1rem 1.5rem;
+  cursor: pointer;
+  font-size: 1.5rem;
+  font-weight: 600;
+  transition: 0.3s;
+  -webkit-transition: 0.3s;
+  -moz-transition: 0.3s;
+  -ms-transition: 0.3s;
+  -o-transition: 0.3s;
+}
+.primaryBtn:hover {
+  background: #4d7dff;
+}
+
+.secondaryBtn {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  border: none;
+  padding: 1.2rem 1.5rem;
+  cursor: pointer;
+  font-size: 1.5rem;
+  font-weight: 600;
+  transition: 0.3s;
+  color: #8d93a6;
+  -webkit-transition: 0.3s;
+  -moz-transition: 0.3s;
+  -ms-transition: 0.3s;
+  -o-transition: 0.3s;
+}
+.secondaryBtn:hover {
+  color: var(--foreground);
+}
+
+.stats {
+  /* margin-top: 5rem; */
+
+  display: flex;
+  /* gap: 4rem; */
+
+  flex-wrap: wrap;
+  justify-content: space-evenly;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.stat {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  /* gap: 4rem; */
+
+  /* flex-wrap: wrap; */
+  justify-content: center;
+  align-items: center;
+}
+
+.stat h2 {
+  font-size: 3rem;
+
+  margin-bottom: 0.5rem;
+  background: linear-gradient(135deg, #38bdf8, #8b5cf6);
+
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.stat p {
+  color: #94a3b8;
+  font-size: 1.2rem;
+}
+
+@media (max-width: 990px) {
+  .hero {
+    padding: 2rem;
+  }
+  .heroTitle {
+    font-size: 8rem;
+  }
+  .heroDesc {
+    font-size: 1.6rem;
+  }
+  .stats {
+    gap: 2rem;
+  }
+}

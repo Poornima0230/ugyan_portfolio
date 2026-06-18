@@ -1,0 +1,59 @@
+.cta {
+  padding: 10rem 2rem;
+
+  text-align: center;
+}
+
+.cta span {
+  color: #4d7dff;
+
+  letter-spacing: 4px;
+
+  font-size: 1.2rem;
+}
+
+.cta h2 {
+  margin-top: 2rem;
+
+  font-size: clamp(3rem, 8vw, 7rem);
+
+  line-height: 1;
+
+  max-width: 900px;
+
+  margin-inline: auto;
+}
+
+.cta p {
+  max-width: 700px;
+
+  margin: 2rem auto;
+
+  color: #8b92a5;
+
+  line-height: 1.8;
+
+  font-size: 1.4rem;
+}
+
+.cta button {
+  margin-top: 1rem;
+
+  padding: 1rem 2rem;
+
+  border: 1px solid #4d7dff;
+
+  background: transparent;
+
+  color: white;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+
+  font-size: 1.2rem;
+}
+
+.cta button:hover {
+  background: #4d7dff;
+}
